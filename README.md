@@ -94,4 +94,4 @@ The final insights are served via Metabase.
 
 👨‍💻 Author
 
-Mohamed Hesham Elnady Data Science Graduate | Aspiring Data Engineer 
+Mohamed Hesham Elnady Aspiring Data Engineer 
