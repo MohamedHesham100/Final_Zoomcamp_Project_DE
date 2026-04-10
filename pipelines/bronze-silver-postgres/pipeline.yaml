@@ -1,0 +1,2 @@
+name: bronze-silver-postgres
+schedule: "0 0 * * *" 

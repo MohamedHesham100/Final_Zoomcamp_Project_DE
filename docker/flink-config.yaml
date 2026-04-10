@@ -1,0 +1,14 @@
+blob.server.port: '6124'
+jobmanager.rpc.address: jobmanager
+jobmanager.rpc.port: 6123
+jobmanager.memory.process.size: 1600m
+taskmanager.memory.process.size: 1728m
+taskmanager.memory.jvm-metaspace.size: 512m
+taskmanager.numberOfTaskSlots: 1
+parallelism.default: 1
+python.executable: /opt/pyflink/.venv/bin/python
+
+env.java.opts: >
+  --add-opens=java.base/java.util=ALL-UNNAMED
+  --add-opens=java.base/java.lang=ALL-UNNAMED
+  --add-opens=java.base/java.nio=ALL-UNNAMED
